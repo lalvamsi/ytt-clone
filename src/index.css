@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Global page styles: set white text and dark background */
+body {
+	color: #ffffff;
+	background-color: #000000;
+}
