@@ -17,12 +17,12 @@ function VideoCard({ video }) {
       </div>
 
       <div className="p-3">
-            <h3 className="font-semibold text-sm line-clamp-2 text-white">
+        <h3 className="font-semibold text-sm line-clamp-2">
           {video.title}
         </h3>
-            <p className="text-white text-xs mt-1">
-              {video.channel}
-            </p>
+        <p className="text-white-400 text-xs mt-1">
+          {video.channel}
+        </p>
       </div>
     </div>
   );

@@ -8,7 +8,7 @@
 //     async function fetchVideos() {
 //       try {
 //         const response = await fetch(
-//           `https://www.googleapis.com/youtube/v3/videos?part=snippet&chart=mostPopular&regionCode=US&maxResults=30&key=${import.meta.env.VITE_RAPID_API_KEY}`
+//           `https://www.googleapis.com/youtube/v3/videos?part=snippet&chart=mostPopular&regionCode=US&maxResults=30&key=${import.meta.env.VITE_YOUTUBE_API_KEY}`
 //         );
 
 //         const data = await response.json();
